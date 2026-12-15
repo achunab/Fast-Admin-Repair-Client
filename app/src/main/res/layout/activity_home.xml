@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 1. IMAGEN DE FONDO CENTRADA -->
+    <ImageView
+        android:id="@+id/imgFondo"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="180dp"
+        android:src="@drawable/bg_fastrepair" />
+
+    <!-- 2. TODO TU CONTENIDO ENCIMA -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:background="#E3F2FD">
+
+        <TextView
+            android:id="@+id/tvNombreUsuario"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NombreUsuario"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="40dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Panel de Incidencias"
+            android:textColor="#1565C0"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="32dp"/>
+
+        <Button android:id="@+id/btnNueva"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="➕ Nueva Incidencia"
+            android:textColor="#1565C0"
+            android:background="#FEF6E7"
+            android:textSize="16sp" />
+
+        <Button android:id="@+id/btnEnEspera"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="16dp"
+            android:text="🕐️ En Espera"
+            android:textColor="#1565C0"
+            android:background="#FEF6E7"
+            android:textSize="16sp"/>
+
+        <Button android:id="@+id/btnEnCurso"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="16dp"
+            android:text="🛠️ En Curso"
+            android:textColor="#1565C0"
+            android:background="#FEF6E7"
+            android:textSize="16sp"/>
+
+        <Button android:id="@+id/btnFinalizadas"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="16dp"
+            android:text="✅ Finalizadas"
+            android:textColor="#1565C0"
+            android:background="#FEF6E7"
+            android:textSize="16sp"/>
+
+        <Button android:id="@+id/btnCerrarSesion"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="16dp"
+            android:text="🚷 Cerrar Sesión"
+            android:textColor="#1565C0"
+            android:background="#FEF6E7"
+            android:textSize="16sp"/>
+    </LinearLayout>
+</FrameLayout>
