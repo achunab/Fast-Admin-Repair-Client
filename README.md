@@ -6,7 +6,7 @@ El cliente crea su incidencia, el técnico la ve en su panel de admin y la actua
 ## 📱 Screenshots
 | Login | Panel | Nueva Incidencia | En Revisión |
 | :---: | :---: | :---: | :---: |
-| ![Splash](screenshots/splash.jpeg) | ![Login](screenshots/login.jpeg) | ![Panel](screenshots/dashboard.jpeg) | ![Nueva](screenshots/nueva.jpeg) | ![Lista](screenshots/incidencia.jpeg) |
+| ![Login](screenshots/login.jpeg) | ![Panel](screenshots/dashboard.jpeg) | ![Nueva](screenshots/nueva.jpeg) | ![Lista](screenshots/incidencia.jpeg) |
 
 ## ✨ Funciones
 
